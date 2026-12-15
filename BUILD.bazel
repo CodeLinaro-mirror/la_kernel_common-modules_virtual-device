@@ -811,7 +811,7 @@ pkg_files(
         ":virtual_device_riscv64_initramfs",
         ":virtual_device_riscv64_modules_install",
         "//common:kernel_riscv64",
-        "//common:kernel_riscv64_images",
+        "//common:kernel_riscv64_system_dlkm_image",
     ],
     strip_prefix = strip_prefix.files_only(),
     visibility = ["//visibility:private"],
