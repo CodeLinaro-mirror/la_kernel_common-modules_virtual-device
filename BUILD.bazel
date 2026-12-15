@@ -741,6 +741,7 @@ kernel_build(
         "riscv64",
         map_each = paths.basename,
     ) + _VIRT_COMMON_MODULES + _VIRT_RISCV64_MODULES,
+    pahole = "//common:pahole",
     post_defconfig_fragments = [
         "virtual_device_core.fragment",
         "virtual_device.fragment",
